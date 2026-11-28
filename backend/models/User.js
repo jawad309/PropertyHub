@@ -22,6 +22,10 @@ const userSchema = new mongoose.Schema(
       required: [true, "Password is required"],
       minlength: 6,
     },
+
+    // Password reset ke liye (sirf token ka hash save hota hai)
+    resetTokenHash: String,
+    resetTokenExpires: Date,
   },
   {
     timestamps: true,
