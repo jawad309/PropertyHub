@@ -12,6 +12,7 @@ import Auth from "./pages/Auth";
 import About from "./pages/About";
 import Cart from "./pages/Cart";
 import Contact from "./pages/Contact";
+import ResetPassword from "./pages/ResetPassword";
 
 function App() {
 return ( <div className="app"> <Navbar />
@@ -40,6 +41,11 @@ return ( <div className="app"> <Navbar />
       />
 
       <Route path="/auth" element={<Auth />} />
+
+      <Route
+        path="/reset-password"
+        element={<ResetPassword />}
+      />
 
       <Route path="/about" element={<About />} />
 
